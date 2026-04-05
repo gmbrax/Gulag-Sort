@@ -1,0 +1,14 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "gulag-sort"
+version = "0.1.0"
+description = "Stalin Sort with rehabilitation — elements are re-educated, not executed"
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.8"
+
+[project.urls]
+Repository = "https://github.com/seu-user/goulag-sort"
